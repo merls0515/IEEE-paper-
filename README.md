@@ -7,8 +7,6 @@ The project is inspired by and aligned with my published research work:
 
 > *Catalyzing Epilepsy Detection: A Deep Learning Approach with LSTM Networks for EEG Analysis* (IEEE, 2024)
 
----
-
 ## 💡 Project Overview
 
 Epilepsy diagnosis traditionally relies on manual inspection of EEG signals by
@@ -21,8 +19,6 @@ classify EEG segments as:
 
 To avoid privacy issues and data availability limitations, the project uses
 **synthetic EEG-like data** that mimics time-series patterns.
-
----
 
 ## 🧠 Methodology
 
@@ -45,8 +41,6 @@ To avoid privacy issues and data availability limitations, the project uses
      - **Confusion Matrix**
      - **ROC Curve (AUC)**
      - **Precision–Recall Curve (Average Precision)**
-
----
 
 ## 📊 Results (Synthetic Demonstration)
 
