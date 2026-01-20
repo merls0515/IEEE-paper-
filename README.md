@@ -341,7 +341,7 @@ epilepsy-detection-lstm/
 ### 📖 **Citation**
 
 ```bibtex
-@inproceedings{your_paper_2024,
+@inproceedings{[IEEE_paper_2024](https://ieeexplore.ieee.org/document/10957204),
   title={Catalyzing Epilepsy Detection: A Deep Learning Approach with LSTM Networks for EEG Analysis},
   author={Your Name},
   booktitle={IEEE Conference Proceedings},
